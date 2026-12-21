@@ -7,7 +7,7 @@ import streamlit as st
 DB_PATH = Path("data/processed/sales.duckdb")
 
 st.set_page_config(page_title="Pharma Sales Dashboard", layout="wide")
-st.title("Pharma Sales Dashboard")
+st.title("Pharma Sales Dashboard (v2)")
 
 if not DB_PATH.exists():
     st.error("No data yet. Run: bash run_pipeline.sh")
