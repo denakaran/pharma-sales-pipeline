@@ -7,6 +7,9 @@ concurrency:
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "30 20 * * *"     # 2:00 AM India time, every day
+  workflow_dispatch:          # "Run workflow" button
 
 permissions:
   contents: read
